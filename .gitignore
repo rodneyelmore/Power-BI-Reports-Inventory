@@ -1,0 +1,9 @@
+# Local runtime/config artifacts
+config.json
+*.log
+*.csv
+*metrics*.json
+
+# PowerShell and editor noise
+*.tmp
+.vscode/
